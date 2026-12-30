@@ -1,0 +1,58 @@
+{
+  "schema": 2,
+  "id": "claude-code-2854d472-f0e4-48d2-aaa8-7920cb73c8e9",
+  "harness": "claude-code",
+  "session": "2854d472-f0e4-48d2-aaa8-7920cb73c8e9",
+  "host": "dogwood",
+  "paneId": "w74:p48",
+  "workspaceId": "w74",
+  "depth": 1,
+  "childId": "aaba2cd47cb88f00",
+  "children": [
+    {
+      "id": "95d651213ec4a417",
+      "name": "mobe-probe",
+      "kind": "pi",
+      "harness": "pi",
+      "host": "birch",
+      "paneId": "w6:p16",
+      "origin": "spawn",
+      "startedAt": "2026-11-27T23:05:32.701Z",
+      "lastStatus": "idle",
+      "statusChangedAt": "2026-11-27T23:05:38.073Z",
+      "exitedAt": "2026-11-27T23:07:04.646Z",
+      "depth": 2
+    },
+    {
+      "id": "5a4fef3491580efc",
+      "name": "mobe-probe2",
+      "kind": "pi",
+      "harness": "pi",
+      "host": "birch",
+      "paneId": "w6:p18",
+      "origin": "spawn",
+      "startedAt": "2026-11-27T23:07:05.265Z",
+      "lastStatus": "idle",
+      "statusChangedAt": "2026-11-27T23:08:11.737Z",
+      "exitedAt": "2026-11-27T23:09:23.991Z",
+      "depth": 2
+    },
+    {
+      "id": "3664fca0ec2d4713",
+      "name": "zare-pi",
+      "kind": "pi",
+      "harness": "pi",
+      "host": "alder",
+      "paneId": "w1:p4",
+      "workspaceId": "w1",
+      "origin": "adopt",
+      "startedAt": "2026-11-27T23:08:43.309Z",
+      "lastStatus": "done",
+      "statusChangedAt": "2026-11-27T23:09:03.773Z",
+      "exitedAt": "2026-11-27T23:09:22.892Z",
+      "depth": 2
+    }
+  ],
+  "freed": [],
+  "updatedAt": "2026-11-27T23:09:23.991Z"
+}

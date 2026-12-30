@@ -1,0 +1,13 @@
+{
+  "schema": 2,
+  "id": "session-unpanned",
+  "harness": "pi",
+  "session": "unpanned",
+  "host": "birch",
+  "depth": 0,
+  "children": [
+    { "id": "msg-a", "name": "msg-a", "kind": "pi", "harness": "pi", "host": "local", "lastStatus": "idle", "session": "msg-a-session" },
+    { "id": "msg-b", "name": "msg-b", "kind": "claude", "harness": "claude-code", "host": "local", "paneId": null, "lastStatus": "idle", "session": "msg-b-session" }
+  ],
+  "freed": []
+}

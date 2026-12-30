@@ -1,0 +1,70 @@
+#!/usr/bin/env bash
+# Cedar kiosk: full-screen Firefox on http://birch.home:4780/, no blanking.
+# The box has a mouse, so the pointer stays visible; an invisible pointer is a
+# screen nobody can operate.
+set -u
+
+uid=$(id -u)
+export XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$uid}"
+export DBUS_SESSION_BUS_ADDRESS="${DBUS_SESSION_BUS_ADDRESS:-unix:path=$XDG_RUNTIME_DIR/bus}"
+
+# Discover the Wayland socket if systemd did not hand it to us.
+if [ -z "${WAYLAND_DISPLAY:-}" ]; then
+    for sock in "$XDG_RUNTIME_DIR"/wayland-*; do
+        if [ -S "$sock" ]; then
+            export WAYLAND_DISPLAY="$(basename "$sock")"
+            break
+        fi
+    done
+fi
+export DISPLAY="${DISPLAY:-:0}"
+export MOZ_ENABLE_WAYLAND=1
+
+# XWayland auth, needed only for the belt-and-braces xset calls below.
+if [ -z "${XAUTHORITY:-}" ]; then
+    for auth in "$XDG_RUNTIME_DIR"/.mutter-Xwaylandauth.*; do
+        if [ -f "$auth" ]; then
+            export XAUTHORITY="$auth"
+            break
+        fi
+    done
+fi
+
+# Wayland equivalents of `xset s off` / `xset -dpms`.
+gsettings set org.gnome.desktop.session idle-delay 0 || true
+gsettings set org.gnome.desktop.screensaver idle-activation-enabled false || true
+gsettings set org.gnome.desktop.screensaver lock-enabled false || true
+gsettings set org.gnome.settings-daemon.plugins.power sleep-inactive-ac-type 'nothing' || true
+gsettings set org.gnome.settings-daemon.plugins.power sleep-inactive-battery-type 'nothing' || true
+if command -v xset >/dev/null 2>&1; then
+    xset s off 2>/dev/null || true
+    xset -dpms 2>/dev/null || true
+    xset s noblank 2>/dev/null || true
+fi
+
+# Invisible pointer while the kiosk is up was removed: cedar now has a mouse.
+
+KIOSK_URL="${KIOSK_URL:-http://birch.home:4780/}"
+
+# Wait for the fleet page before opening the kiosk. After a reboot cedar can
+# reach this line before birch's topology server or mDNS answer, and
+# Firefox would then sit on a connection error until someone restarted it.
+# Bounded so a long outage still leaves the browser on screen.
+for _ in $(seq 1 150); do
+    curl -sf -m 2 -o /dev/null "$KIOSK_URL" && break
+    sleep 2
+ done 2>/dev/null || true
+
+PROFILE="$HOME/snap/firefox/common/.mozilla/firefox/kiosk"
+
+/usr/bin/firefox --kiosk \
+    --profile "$PROFILE" \
+    "$KIOSK_URL"
+
+# The snap launcher hands the URL to the browser and returns at once, so a unit
+# with Restart=always would relaunch it every few seconds and stack windows.
+# Hold the unit open while a browser on this profile runs, so a restart happens
+# only when the kiosk itself dies.
+while pgrep -f "firefox.*$PROFILE" >/dev/null 2>&1; do
+    sleep 5
+done

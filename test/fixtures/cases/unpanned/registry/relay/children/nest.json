@@ -1,0 +1,8 @@
+{
+  "childId": "nest",
+  "parentId": "session-live",
+  "parentHost": "dogwood",
+  "name": "nest",
+  "kind": "pi",
+  "registeredAt": "2026-11-29T00:00:00.000Z"
+}

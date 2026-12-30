@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "id": "claude-code-8529409f-b038-466a-b2c2-b369ed3085f0",
+  "harness": "claude-code",
+  "session": "8529409f-b038-466a-b2c2-b369ed3085f0",
+  "host": "dogwood",
+  "paneId": "w74:p3R",
+  "workspaceId": "w74",
+  "depth": 1,
+  "childId": "d1866e83d7875d4e",
+  "children": [
+    {
+      "id": "0cd62f09b3735bd9",
+      "name": "relay-kepal",
+      "kind": "pi",
+      "harness": "pi",
+      "host": "birch",
+      "paneId": "w6:p2",
+      "origin": "spawn",
+      "startedAt": "2026-11-27T18:30:36.095Z",
+      "lastStatus": "idle",
+      "statusChangedAt": "2026-11-27T18:30:43.531Z",
+      "exitedAt": "2026-11-27T18:34:29.113Z",
+      "depth": 2
+    }
+  ],
+  "freed": [],
+  "updatedAt": "2026-11-27T18:34:29.114Z"
+}

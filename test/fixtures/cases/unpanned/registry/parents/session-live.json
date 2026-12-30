@@ -1,0 +1,18 @@
+{
+  "schema": 2,
+  "id": "session-live",
+  "harness": "pi",
+  "session": "live",
+  "host": "birch",
+  "depth": 0,
+  "paneId": "w1:p1",
+  "children": [
+    { "id": "child-live", "name": "child-live", "kind": "pi", "harness": "pi", "host": "local", "paneId": "w1:p2", "lastStatus": "working" },
+    { "id": "child-unpanned", "name": "child-unpanned", "kind": "pi", "harness": "pi", "host": "local", "lastStatus": "idle" },
+    { "id": "nest", "name": "nest", "kind": "pi", "harness": "pi", "host": "local", "paneId": "w1:p3", "lastStatus": "idle" }
+  ],
+  "freed": [
+    { "id": "peer-stale", "name": "peer-stale", "kind": "pi", "paneId": "w9:p9", "freedAt": "2026-11-29T00:00:00.000Z", "freedBy": "session-live" },
+    { "id": "peer-unpanned", "name": "peer-unpanned", "kind": "pi", "freedAt": "2026-11-29T00:00:00.000Z", "freedBy": "session-live" }
+  ]
+}

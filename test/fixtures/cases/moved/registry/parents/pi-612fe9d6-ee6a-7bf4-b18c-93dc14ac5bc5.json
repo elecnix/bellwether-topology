@@ -1,0 +1,56 @@
+{
+  "schema": 2,
+  "id": "pi-612fe9d6-ee6a-7bf4-b18c-93dc14ac5bc5",
+  "harness": "pi",
+  "session": "612fe9d6-ee6a-7bf4-b18c-93dc14ac5bc5",
+  "host": "dogwood",
+  "paneId": "w74:p2J",
+  "workspaceId": "w74",
+  "depth": 1,
+  "children": [
+    {
+      "id": "19361b30b07f3058",
+      "name": "kip-c1",
+      "kind": "pi",
+      "harness": "pi",
+      "host": "birch",
+      "paneId": "w3:pF",
+      "origin": "spawn",
+      "startedAt": "2026-11-27T07:24:09.272Z",
+      "lastStatus": "unknown",
+      "statusChangedAt": "2026-11-27T07:24:27.384Z",
+      "exitedAt": "2026-11-27T07:25:46.051Z",
+      "depth": 2
+    },
+    {
+      "id": "7d1ece96a5d81fdf",
+      "name": "kip-c1b",
+      "kind": "pi",
+      "harness": "pi",
+      "host": "birch",
+      "paneId": "w3:pH",
+      "origin": "spawn",
+      "startedAt": "2026-11-27T07:25:50.053Z",
+      "lastStatus": "unknown",
+      "statusChangedAt": "2026-11-27T07:25:56.751Z",
+      "exitedAt": "2026-11-27T07:29:42.141Z",
+      "depth": 2
+    },
+    {
+      "id": "a24ed93c0892f827",
+      "name": "kip-c2",
+      "kind": "pi",
+      "harness": "pi",
+      "host": "birch",
+      "paneId": "w3:pJ",
+      "origin": "spawn",
+      "startedAt": "2026-11-27T07:27:18.777Z",
+      "lastStatus": "unknown",
+      "statusChangedAt": "2026-11-27T07:27:25.045Z",
+      "exitedAt": "2026-11-27T07:29:40.897Z",
+      "depth": 2
+    }
+  ],
+  "freed": [],
+  "updatedAt": "2026-11-27T07:29:42.141Z"
+}

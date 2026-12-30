@@ -1,0 +1,24 @@
+{
+  "type": "relay-status",
+  "id": "fixture",
+  "hosts": [
+    {
+      "host": "46f67d2b5337dbbb72ee097407c6fa6f",
+      "status": "connected",
+      "target": "mac",
+      "since": "2026-11-29T03:37:51.540Z",
+      "lastConnectedAt": "2026-11-29T03:37:51.540Z",
+      "lastDrainAt": "2026-11-29T03:37:51.569Z",
+      "farVersion": "0.1.15"
+    },
+    {
+      "host": "Laptop",
+      "status": "connected",
+      "target": "mac",
+      "since": "2026-11-30T03:20:36.342Z",
+      "lastConnectedAt": "2026-11-30T03:20:36.342Z",
+      "lastDrainAt": "2026-11-30T03:20:36.354Z",
+      "farVersion": "0.1.15"
+    }
+  ]
+}

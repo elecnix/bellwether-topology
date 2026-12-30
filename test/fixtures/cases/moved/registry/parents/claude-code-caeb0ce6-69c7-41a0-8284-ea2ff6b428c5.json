@@ -1,0 +1,15 @@
+{
+  "schema": 2,
+  "id": "claude-code-caeb0ce6-69c7-41a0-8284-ea2ff6b428c5",
+  "harness": "claude-code",
+  "session": "caeb0ce6-69c7-41a0-8284-ea2ff6b428c5",
+  "host": "dogwood",
+  "machineId": "18830943-ebb1-4a45-818b-94c4e481f693",
+  "paneId": "w7Z:p1",
+  "workspaceId": "w7Z",
+  "depth": 1,
+  "childId": "6ad3281a05dade39",
+  "children": [],
+  "freed": [],
+  "updatedAt": "2026-11-28T19:56:08.672Z"
+}

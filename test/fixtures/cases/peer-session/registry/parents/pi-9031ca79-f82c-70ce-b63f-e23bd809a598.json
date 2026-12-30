@@ -1,0 +1,46 @@
+{
+  "schema": 2,
+  "id": "pi-9031ca79-f82c-70ce-b63f-e23bd809a598",
+  "harness": "pi",
+  "session": "9031ca79-f82c-70ce-b63f-e23bd809a598",
+  "host": "dogwood",
+  "machineId": "18830943-ebb1-4a45-818b-94c4e481f693",
+  "depth": 0,
+  "childId": "d7b1e84e0a666655",
+  "children": [
+    {
+      "id": "940f6a69d3cbe479",
+      "name": "zitaf-puga",
+      "kind": "claude",
+      "harness": "claude-code",
+      "host": "46f67d2b5337dbbb72ee097407c6fa6f",
+      "paneId": "w32:p1",
+      "workspaceId": "w32",
+      "origin": "adopt",
+      "startedAt": "2026-11-27T21:12:49.041Z",
+      "lastStatus": "idle",
+      "statusChangedAt": "2026-11-30T03:35:03.026Z",
+      "depth": 1,
+      "session": {
+        "kind": "id",
+        "value": "404ef265-db60-4e96-b935-bb922a772818"
+      }
+    },
+    {
+      "id": "2227ca52be731a14",
+      "name": "manev-lori-kodozokoz",
+      "kind": "pi",
+      "harness": "pi",
+      "host": "Laptop",
+      "paneId": "w40:p1",
+      "workspaceId": "w40",
+      "startedAt": "2026-11-27T22:10:00.000Z",
+      "lastStatus": "done",
+      "statusChangedAt": "2026-11-28T01:10:00.000Z",
+      "depth": 1
+    }
+  ],
+  "freed": [],
+  "agentName": "torizuf-sibug-5",
+  "label": "stale-herdr-tab"
+}

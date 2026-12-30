@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**/*.png']
+  pull_request:
+    paths-ignore: ['**/*.png']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      # The oldest release `engines` in package.json allows, and the first 22.x
+      # that runs TypeScript files without a flag.
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22.18'
+          cache: npm
+      - run: node --version
+      - run: npm ci
+      - run: npm run typecheck
+      # The server test serves the built bundle, so the build comes first.
+      - run: npm run build
+      - run: npm test

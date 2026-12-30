@@ -1,0 +1,14 @@
+[Unit]
+Description=Cedar fullscreen kiosk (Bellwether fleet topology)
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/kiosk
+ExecStopPost=-/usr/bin/gsettings set org.gnome.desktop.interface cursor-theme Yaru
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

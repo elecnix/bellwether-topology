@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The MacBook pushes its own snapshot to birch, because birch holds
+     no key for it and must never knock: nothing on birch or dogwood
+     dials this machine. Install as ~/Library/LaunchAgents/local.bellwether-topology-push.plist,
+     then `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/local.bellwether-topology-push.plist`.
+     The shell is not decoration: launchd does not read a login PATH, and the
+     paths below name the node binary and the two files on each side. -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>local.bellwether-topology-push</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>-lc</string>
+    <string>exec node "$HOME/Source/bellwether-topology/topology-view/src/cli.ts" --push-ssh birch --label "Laptop" --push-inbox /home/operator/.local/state/bellwether-topology/inbox --push-script /home/operator/Source/bellwether-topology/topology-view/src/receive.ts --push-node /home/linuxbrew/.linuxbrew/bin/node --push-interval 5000</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>StandardOutPath</key>
+  <string>/Users/operator/Library/Logs/bellwether-topology-push.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/operator/Library/Logs/bellwether-topology-push.log</string>
+</dict>
+</plist>

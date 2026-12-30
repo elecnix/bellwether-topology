@@ -1,0 +1,15 @@
+{
+  "schema": 2,
+  "id": "pi-4b643583-8a0b-76e9-839e-88c82e2b5e1a",
+  "harness": "pi",
+  "session": "4b643583-8a0b-76e9-839e-88c82e2b5e1a",
+  "host": "dogwood",
+  "machineId": "18830943-ebb1-4a45-818b-94c4e481f693",
+  "paneId": "w39:pZ",
+  "workspaceId": "w39",
+  "depth": 2,
+  "childId": "04b877e875322480",
+  "children": [],
+  "freed": [],
+  "updatedAt": "2026-11-28T19:56:08.626Z"
+}

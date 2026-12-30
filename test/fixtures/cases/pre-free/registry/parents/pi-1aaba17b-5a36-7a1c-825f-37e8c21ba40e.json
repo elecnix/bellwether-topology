@@ -1,0 +1,48 @@
+{
+  "schema": 2,
+  "id": "pi-1aaba17b-5a36-7a1c-825f-37e8c21ba40e",
+  "harness": "pi",
+  "session": "1aaba17b-5a36-7a1c-825f-37e8c21ba40e",
+  "host": "dogwood",
+  "machineId": "18830943-ebb1-4a45-818b-94c4e481f693",
+  "paneId": "w7Y:p1",
+  "workspaceId": "w7Y",
+  "depth": 1,
+  "childId": "f512dd3a16345232",
+  "children": [
+    {
+      "id": "2bb2b52466f9daad",
+      "name": "vusokus-pi-probe",
+      "agentName": "zopale-sokeru-46",
+      "kind": "pi",
+      "harness": "pi",
+      "host": "local",
+      "paneId": "w7Y:p3",
+      "workspaceId": "w7Y",
+      "origin": "spawn",
+      "startedAt": "2026-11-28T18:39:38.643Z",
+      "lastStatus": "done",
+      "statusChangedAt": "2026-11-28T18:39:45.972Z",
+      "exitedAt": "2026-11-28T18:40:39.466Z",
+      "depth": 2
+    },
+    {
+      "id": "77dc0d306e0db27d",
+      "name": "vusokus-claude-probe",
+      "kind": "claude",
+      "harness": "claude-code",
+      "host": "local",
+      "paneId": "w7Y:p4",
+      "workspaceId": "w7Y",
+      "origin": "spawn",
+      "startedAt": "2026-11-28T18:39:38.645Z",
+      "lastStatus": "done",
+      "statusChangedAt": "2026-11-28T18:40:07.311Z",
+      "exitedAt": "2026-11-28T18:40:39.364Z",
+      "depth": 2
+    }
+  ],
+  "freed": [],
+  "disconnectedAt": "2026-11-28T18:41:28.754Z",
+  "updatedAt": "2026-11-28T18:41:28.755Z"
+}

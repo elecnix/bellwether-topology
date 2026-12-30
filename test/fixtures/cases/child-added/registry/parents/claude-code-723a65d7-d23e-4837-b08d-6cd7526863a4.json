@@ -1,0 +1,73 @@
+{
+  "schema": 2,
+  "id": "claude-code-723a65d7-d23e-4837-b08d-6cd7526863a4",
+  "harness": "claude-code",
+  "session": "723a65d7-d23e-4837-b08d-6cd7526863a4",
+  "host": "dogwood",
+  "paneId": "w74:p32",
+  "workspaceId": "w74",
+  "depth": 1,
+  "children": [
+    {
+      "id": "ac0608cb55597e28",
+      "name": "le-187",
+      "kind": "claude",
+      "harness": "claude-code",
+      "host": "local",
+      "paneId": "w74:p33",
+      "workspaceId": "w74",
+      "origin": "spawn",
+      "startedAt": "2026-11-27T08:22:47.123Z",
+      "lastStatus": "unknown",
+      "statusChangedAt": "2026-11-27T08:33:26.130Z",
+      "exitedAt": "2026-11-27T08:33:28.429Z",
+      "depth": 2
+    },
+    {
+      "id": "e1a682a3e44310e2",
+      "name": "le-177",
+      "kind": "claude",
+      "harness": "claude-code",
+      "host": "local",
+      "paneId": "w74:p34",
+      "workspaceId": "w74",
+      "origin": "spawn",
+      "startedAt": "2026-11-27T08:22:51.929Z",
+      "lastStatus": "unknown",
+      "statusChangedAt": "2026-11-27T08:27:55.328Z",
+      "exitedAt": "2026-11-27T08:28:04.639Z",
+      "depth": 2
+    },
+    {
+      "id": "fee8ab9f7bcb4a02",
+      "name": "le-178",
+      "kind": "claude",
+      "harness": "claude-code",
+      "host": "local",
+      "paneId": "w74:p35",
+      "workspaceId": "w74",
+      "origin": "spawn",
+      "startedAt": "2026-11-27T08:22:57.468Z",
+      "lastStatus": "unknown",
+      "statusChangedAt": "2026-11-27T08:33:42.319Z",
+      "exitedAt": "2026-11-27T08:33:47.256Z",
+      "depth": 2
+    },
+    {
+      "id": "def38e7f2fa29ffb",
+      "name": "le-179",
+      "kind": "claude",
+      "harness": "claude-code",
+      "host": "local",
+      "paneId": "w74:p36",
+      "workspaceId": "w74",
+      "origin": "spawn",
+      "startedAt": "2026-11-27T08:23:02.893Z",
+      "lastStatus": "done",
+      "statusChangedAt": "2026-11-27T08:37:20.489Z",
+      "depth": 2
+    }
+  ],
+  "freed": [],
+  "updatedAt": "2026-11-27T08:40:23.272Z"
+}

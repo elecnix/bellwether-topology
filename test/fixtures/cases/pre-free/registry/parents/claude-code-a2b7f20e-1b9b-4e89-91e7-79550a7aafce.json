@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "id": "claude-code-a2b7f20e-1b9b-4e89-91e7-79550a7aafce",
+  "harness": "claude-code",
+  "session": "a2b7f20e-1b9b-4e89-91e7-79550a7aafce",
+  "host": "dogwood",
+  "paneId": "w77:p8",
+  "workspaceId": "w77",
+  "depth": 2,
+  "children": [
+    {
+      "id": "aca5a9c1caa762cf",
+      "name": "ne-durufazolu",
+      "kind": "pi",
+      "harness": "pi",
+      "host": "local",
+      "paneId": "w77:pA",
+      "workspaceId": "w77",
+      "origin": "spawn",
+      "startedAt": "2026-11-27T08:46:05.060Z",
+      "lastStatus": "unknown",
+      "statusChangedAt": "2026-11-27T08:46:11.092Z",
+      "exitedAt": "2026-11-27T08:46:13.304Z",
+      "depth": 3
+    }
+  ],
+  "freed": [],
+  "updatedAt": "2026-11-27T08:46:13.304Z"
+}

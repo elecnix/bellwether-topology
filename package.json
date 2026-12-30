@@ -1,0 +1,26 @@
+{
+  "name": "bellwether-topology",
+  "version": "0.1.0",
+  "description": "A live, read-only topology view of a Bellwether fleet: machines, agents, parent-child and peer edges",
+  "scripts": {
+    "build": "esbuild src/web/main.ts --bundle --format=esm --target=es2022 --outfile=public/build/app.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node --test --test-concurrency=2 --test-timeout=120000 test/*.test.ts",
+    "start": "npm run build && node src/cli.ts",
+    "serve": "node src/cli.ts",
+    "fixtures": "node tools/record-fixture.ts",
+    "cases": "node tools/make-cases.ts",
+    "visual": "node tools/visual.mjs"
+  },
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "esbuild": "^0.27.0",
+    "typescript": "^5.9.3"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  }
+}

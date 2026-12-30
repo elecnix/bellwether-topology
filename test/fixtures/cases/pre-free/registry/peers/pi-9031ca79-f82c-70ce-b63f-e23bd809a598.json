@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "address": "pi-9031ca79-f82c-70ce-b63f-e23bd809a598",
+  "name": "pi session 9031ca79-f82c-70ce-b63f-e23bd809a598",
+  "peers": [
+    {
+      "address": "6b1c23646b60d410",
+      "name": "lib-throwaway",
+      "relation": "freed-child",
+      "since": "2026-11-28T19:57:53.541Z"
+    }
+  ]
+}

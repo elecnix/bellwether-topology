@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bellwether fleet topology</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="title">
+        <h1>Bellwether fleet</h1>
+      </div>
+      <dl class="counts" id="counts" aria-live="polite"></dl>
+      <p class="byline">
+        <span class="readonly">read only</span>
+      </p>
+      <button class="themebtn" id="themebtn" type="button" aria-label="Theme: dark" title="Theme: dark">◐</button>
+    </header>
+
+    <main class="layout">
+      <section class="stage-wrap">
+        <canvas
+          id="stage"
+          aria-label="Fleet topology: machines hold agents, arrows run from parent to child and dashed lines join peers. Point at a machine name or an agent for its record."
+        ></canvas>
+        <canvas id="pulse" aria-hidden="true"></canvas>
+        <p class="hint" id="hint">
+          <span id="status" class="status">connecting</span>
+          <span class="dot">·</span>
+          <span id="revision">no snapshot yet</span>
+          <span class="dot">·</span>
+          <span class="keys">wheel zoom · drag · click copy · <kbd>f</kbd> fit</span>
+        </p>
+        <div class="tooltip" id="tooltip" hidden></div>
+        <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+          <span class="toast-title"></span>
+          <span class="toast-value mono"></span>
+        </div>
+      </section>
+    </main>
+
+    <!-- Off the stage, so the fleet still reads as words: a screen reader hears
+         the same listing the graph draws, the changes as they land, and the
+         record of the agent a reader picked. -->
+    <div class="sr-only">
+      <ol id="ticker" aria-live="polite">
+        <li class="quiet">waiting for the first change</li>
+      </ol>
+      <div id="fleetText"></div>
+      <p id="selected" aria-live="polite"></p>
+    </div>
+
+    <noscript><p>This page draws the fleet with JavaScript. The server's <code>/api/snapshot</code> returns the same data as JSON.</p></noscript>
+    <script type="module" src="/build/app.js"></script>
+  </body>
+</html>

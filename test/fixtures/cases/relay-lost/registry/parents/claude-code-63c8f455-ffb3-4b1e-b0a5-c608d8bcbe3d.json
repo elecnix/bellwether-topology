@@ -1,0 +1,42 @@
+{
+  "schema": 2,
+  "id": "claude-code-63c8f455-ffb3-4b1e-b0a5-c608d8bcbe3d",
+  "harness": "claude-code",
+  "session": "63c8f455-ffb3-4b1e-b0a5-c608d8bcbe3d",
+  "host": "dogwood",
+  "paneId": "w74:p2H",
+  "workspaceId": "w74",
+  "depth": 1,
+  "children": [
+    {
+      "id": "40fab9ab79015889",
+      "name": "msg-a",
+      "kind": "claude",
+      "harness": "claude-code",
+      "host": "birch",
+      "paneId": "w3:pE",
+      "origin": "spawn",
+      "startedAt": "2026-11-27T07:24:09.122Z",
+      "lastStatus": "unknown",
+      "statusChangedAt": "2026-11-27T07:25:30.526Z",
+      "exitedAt": "2026-11-27T07:26:16.504Z",
+      "depth": 2
+    },
+    {
+      "id": "3a76948ba3512467",
+      "name": "msg-b",
+      "kind": "claude",
+      "harness": "claude-code",
+      "host": "birch",
+      "paneId": "w3:pG",
+      "origin": "spawn",
+      "startedAt": "2026-11-27T07:25:07.726Z",
+      "lastStatus": "unknown",
+      "statusChangedAt": "2026-11-27T07:26:10.243Z",
+      "exitedAt": "2026-11-27T07:26:17.396Z",
+      "depth": 2
+    }
+  ],
+  "freed": [],
+  "updatedAt": "2026-11-27T07:26:17.396Z"
+}

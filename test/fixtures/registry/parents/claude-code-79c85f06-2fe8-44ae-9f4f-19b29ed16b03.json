@@ -1,0 +1,45 @@
+{
+  "schema": 2,
+  "id": "claude-code-79c85f06-2fe8-44ae-9f4f-19b29ed16b03",
+  "harness": "claude-code",
+  "session": "79c85f06-2fe8-44ae-9f4f-19b29ed16b03",
+  "host": "dogwood",
+  "paneId": "w7V:p1",
+  "workspaceId": "w7V",
+  "depth": 1,
+  "childId": "4978aaf4d2a099c8",
+  "children": [
+    {
+      "id": "7ebcc91b1ff1b3aa",
+      "name": "tisop-tapub-muzuv",
+      "kind": "pi",
+      "harness": "pi",
+      "host": "cedar",
+      "paneId": "w1:p2",
+      "origin": "spawn",
+      "startedAt": "2026-11-28T06:39:02.006Z",
+      "lastStatus": "done",
+      "statusChangedAt": "2026-11-28T06:39:16.124Z",
+      "exitedAt": "2026-11-28T06:53:20.468Z",
+      "depth": 2
+    },
+    {
+      "id": "b4c9314c8a99d9c5",
+      "name": "tisop-tapub-popom",
+      "kind": "pi",
+      "harness": "pi",
+      "host": "cedar",
+      "paneId": "w1:p3",
+      "workspaceId": "w1",
+      "origin": "adopt",
+      "startedAt": "2026-11-28T06:39:55.653Z",
+      "lastStatus": "done",
+      "statusChangedAt": "2026-11-28T06:40:01.074Z",
+      "exitedAt": "2026-11-28T06:53:22.433Z",
+      "depth": 2
+    }
+  ],
+  "freed": [],
+  "disconnectedAt": "2026-11-28T06:54:05.659Z",
+  "updatedAt": "2026-11-28T06:54:05.659Z"
+}

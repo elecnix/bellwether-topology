@@ -1,0 +1,13 @@
+{
+  "schema": 2,
+  "id": "pi-gone",
+  "harness": "pi",
+  "session": "gone",
+  "host": "birch",
+  "depth": 0,
+  "paneId": "w9:p1",
+  "children": [
+    { "id": "child-vi-vugi", "name": "child-vi-vugi", "kind": "pi", "harness": "pi", "host": "local", "paneId": "w9:p2", "lastStatus": "idle" }
+  ],
+  "freed": []
+}

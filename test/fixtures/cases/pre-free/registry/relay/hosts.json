@@ -1,0 +1,23 @@
+{
+  "birch": {
+    "target": "birch",
+    "lastDrainAt": "2026-11-28T20:00:04.445Z",
+    "lastConnectedAt": "2026-11-28T20:00:04.364Z",
+    "lastError": "ssh birch exited with 0: it printed only a Node warning, which is not the cause: (node:1000) ExperimentalWarning: SQLite is an experimental feature and might change at any time"
+  },
+  "46f67d2b5337dbbb72ee097407c6fa6f": {
+    "target": "mac",
+    "lastDrainAt": "2026-11-28T19:56:08.999Z",
+    "lastConnectedAt": "2026-11-28T19:56:08.958Z"
+  },
+  "alder": {
+    "target": "makasosed-pamik",
+    "lastDrainAt": "2026-11-28T19:56:09.863Z",
+    "lastConnectedAt": "2026-11-28T19:56:09.826Z"
+  },
+  "cedar": {
+    "target": "cedar",
+    "lastDrainAt": "2026-11-28T20:10:16.493Z",
+    "lastConnectedAt": "2026-11-28T20:10:16.457Z"
+  }
+}

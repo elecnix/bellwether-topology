@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "address": "6ad3281a05dade39",
+  "name": "relay",
+  "peers": [
+    {
+      "address": "pi-9031ca79-f82c-70ce-b63f-e23bd809a598",
+      "name": "pi session 9031ca79-f82c-70ce-b63f-e23bd809a598",
+      "relation": "former-parent",
+      "since": "2026-11-28T18:40:59.216Z"
+    }
+  ],
+  "freed": {
+    "at": "2026-11-28T18:40:59.216Z",
+    "by": "pi-9031ca79-f82c-70ce-b63f-e23bd809a598",
+    "byName": "pi session 9031ca79-f82c-70ce-b63f-e23bd809a598",
+    "name": "relay",
+    "kind": "claude"
+  }
+}

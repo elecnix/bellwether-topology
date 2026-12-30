@@ -1,0 +1,20 @@
+[Unit]
+Description=Bellwether fleet topology view (read-only)
+Documentation=https://github.com/elecnix/bellwether-topology/blob/main/deploy/README.md
+After=network-online.target
+
+[Service]
+Type=simple
+# One checkout name on every machine, so this file runs unchanged wherever it is
+# installed. Deployment checks that worktree out detached at a merge commit.
+WorkingDirectory=%h/Source/bellwether-topology/topology-view
+# public/build/app.js is ignored by git, so a fresh checkout has no bundle.
+# Build it at every start rather than depending on a manual step.
+ExecStartPre=/home/linuxbrew/.linuxbrew/bin/npm run build
+ExecStart=/home/linuxbrew/.linuxbrew/bin/node src/cli.ts --host 0.0.0.0 --port 4780
+# A view that exits is still a view that has to come back, whatever the code.
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target

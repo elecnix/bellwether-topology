@@ -1,0 +1,22 @@
+{
+  "schema": 2,
+  "id": "pi-remote",
+  "harness": "pi",
+  "session": "remote",
+  "host": "dogwood",
+  "depth": 0,
+  "paneId": "w5:p1",
+  "children": [
+    {
+      "id": "child-remote",
+      "name": "child-remote",
+      "kind": "pi",
+      "harness": "pi",
+      "host": "dogwood",
+      "paneId": "w5:p2",
+      "lastStatus": "idle"
+    }
+  ],
+  "freed": [],
+  "machineId": "dogwood-id"
+}

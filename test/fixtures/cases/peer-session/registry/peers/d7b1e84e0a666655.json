@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "address": "d7b1e84e0a666655",
+  "name": "lides-tuvafud-56b",
+  "peers": [
+    {
+      "address": "claude-code-404ef265-db60-4e96-b935-bb922a772818",
+      "name": "claude-code session 404ef265-db60-4e96-b935-bb922a772818",
+      "relation": "former-parent",
+      "since": "2026-11-28T20:54:43.843Z",
+      "registryId": "claude-code-404ef265-db60-4e96-b935-bb922a772818"
+    }
+  ],
+  "freed": {
+    "at": "2026-11-28T20:54:43.843Z",
+    "by": "claude-code-404ef265-db60-4e96-b935-bb922a772818",
+    "byName": "claude-code session 404ef265-db60-4e96-b935-bb922a772818",
+    "name": "lides-tuvafud-56b",
+    "kind": "pi",
+    "host": null
+  }
+}
